@@ -1,0 +1,25 @@
+{
+  "name": "vue3-step10-engineering",
+  "version": "1.0.0",
+  "description": "Vue 3 第十阶段学习 - 项目工程化与部署",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:staging": "vite build --mode staging",
+    "build:prod": "vite build --mode production"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0",
+    "element-plus": "^2.5.0",
+    "axios": "^1.6.0",
+    "pinia": "^2.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

@@ -1,0 +1,45 @@
+<!--
+  =========================================
+  index.html - Vue 应用入口 HTML
+  =========================================
+
+  作用：
+  - 提供 Vue 应用挂载的容器
+  - 引入 Vue 应用的入口脚本
+
+  Java 类比：
+  类似于 Spring Boot 的 templates/index.html
+  或者 JSP 的入口页面
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      meta viewport 确保页面在移动设备上正确显示
+      这是响应式设计的基础配置
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      设置页面标题
+      显示在浏览器标签页上
+    -->
+    <title>Vue 3 第一阶段 - 模板语法学习</title>
+  </head>
+  <body>
+    <!--
+      Vue 应用的挂载点
+      id="app" 是 Vue 应用的根容器
+      注意：id="app" 与 main.js 中的 app.mount('#app') 对应
+    -->
+    <div id="app"></div>
+
+    <!--
+      引入 Vue 应用的入口脚本
+      type="module" 表示这是一个 ES6 模块
+      浏览器会延迟执行此脚本，等待 HTML 解析完成
+    -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
